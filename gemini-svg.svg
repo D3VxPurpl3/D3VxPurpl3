@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="100%" role="img" aria-label="Purple Team Workflow Diagram">
+  <defs>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#ef4444" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#3b82f6" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#a855f7" />
+    </marker>
+  </defs>
+
+  
+  <path d="M 180 56 C 206 56, 204 98, 226 98" fill="none" stroke="#ef4444" stroke-width="2" marker-end="url(#arrow-red)" />
+  <path d="M 180 164 C 206 164, 204 122, 226 122" fill="none" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrow-blue)" />
+  <line x1="366" y1="110" x2="418" y2="110" stroke="#a855f7" stroke-width="2" marker-end="url(#arrow-purple)" />
+
+  
+  <rect x="10" y="20" width="170" height="72" rx="10" fill="#2a1215" stroke="#ef4444" stroke-width="1.5" />
+  <text x="95" y="49" text-anchor="middle" fill="#fecaca" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">RED OPS</text>
+  <text x="95" y="70" text-anchor="middle" fill="#fca5a5" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="10.5">VAPT · PrivEsc · CTF</text>
+
+  
+  <rect x="10" y="128" width="170" height="72" rx="10" fill="#0f1d38" stroke="#3b82f6" stroke-width="1.5" />
+  <text x="95" y="157" text-anchor="middle" fill="#bfdbfe" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">BLUE OPS</text>
+  <text x="95" y="178" text-anchor="middle" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="10.5">Wazuh · Suricata · DFIR</text>
+
+  
+  <rect x="230" y="66" width="136" height="88" rx="14" fill="#2e1065" stroke="#a855f7" stroke-width="2" />
+  <text x="298" y="102" text-anchor="middle" fill="#f3e8ff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">PURPLE LOOP</text>
+  <text x="298" y="125" text-anchor="middle" fill="#d8b4fe" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11">D3VxPurpl3</text>
+
+  
+  <rect x="422" y="56" width="168" height="108" rx="10" fill="#0d2922" stroke="#10b981" stroke-width="1.5" />
+  <text x="506" y="88" text-anchor="middle" fill="#a7f3d0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.5">DEPLOYMENTS</text>
+  <text x="506" y="114" text-anchor="middle" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11">180+ SIEM Endpoints</text>
+  <text x="506" y="135" text-anchor="middle" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11">Zero-Trust Local AI</text>
+</svg>
