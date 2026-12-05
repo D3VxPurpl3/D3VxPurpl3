@@ -15,16 +15,10 @@
 
 > I build defensive pipelines that catch modern attacks—from bare-metal SIEMs monitoring campus networks to zero-trust guardrails for local LLMs. M.Sc. Cyber Security grad, CTF founder, and aspiring **Purple Teamer**.
 
-<table>
-  <tr>
-    <td width="28%" align="center" valign="middle">
-      <img src="https://github.com/D3VxPurpl3.png" width="190" alt="Chandrashekhar Donagaon" />
-    </td>
-    <td width="72%" align="center" valign="middle">
-      <img src="./purple-loop.svg" width="100%" alt="Purple Team Workflow Diagram" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github.com/D3VxPurpl3.png" width="24%" alt="Chandrashekhar Donagaon" />
+  <img src="./purple-loop.svg" width="74%" alt="Purple Team Workflow Diagram" />
+</p>
 
 ### Featured Engineering
 
